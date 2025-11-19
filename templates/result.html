@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OCR Result</title>
+</head>
+<body>
+
+<h2>Extracted Text</h2>
+<pre>{{ extracted_text }}</pre>
+
+<h2>Your Image (text + diagram)</h2>
+<img src="{{ url_for('static', filename='uploads/' + uploaded_image) }}" 
+     style="max-width: 600px; border: 1px solid #ccc;">
+
+<br><br>
+<a href="/">Upload another</a>
+
+</body>
+</html>
